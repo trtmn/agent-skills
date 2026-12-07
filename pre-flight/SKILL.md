@@ -78,8 +78,8 @@ Present results as a markdown table:
 ```
 | Service    | Auth Method     | Status | Details                        |
 |------------|-----------------|--------|--------------------------------|
-| GitHub     | gh CLI/keyring  | OK     | Logged in as trtmn             |
-| Atlassian  | MCP/OAuth       | OK     | Matt Troutman (mattt@...)      |
+| GitHub     | gh CLI/keyring  | OK     | Logged in as <handle>          |
+| Atlassian  | MCP/OAuth       | OK     | Signed in                      |
 | UniFi      | API Key         | OK     | 2 site(s) found                |
 ```
 

@@ -83,7 +83,7 @@ cat > ~/Library/Application\ Support/restish/apis.json << 'EOF'
   "unifi": {
     "base": "https://10.0.0.1",
     "spec_files": [
-      "/Users/fishy/Library/Application Support/restish/specs/network-<version>.json"
+      "<absolute-home>/Library/Application Support/restish/specs/network-<version>.json"
     ],
     "profiles": {
       "default": {
@@ -97,7 +97,7 @@ cat > ~/Library/Application\ Support/restish/apis.json << 'EOF'
 EOF
 ```
 
-Replace `<version>` with the actual spec version (e.g., `10.2.105`). Update `base` if your router IP differs from `10.0.0.1`.
+Replace `<absolute-home>` with your home directory (e.g., `/Users/you`) and `<version>` with the actual spec version (e.g., `10.2.105`). Update `base` if your router IP differs from `10.0.0.1`.
 
 **5. Create the wrapper script:**
 

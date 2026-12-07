@@ -174,11 +174,13 @@ Add a `pushover` entry to `~/Library/Application Support/restish/apis.json`:
   "pushover": {
     "base": "https://api.pushover.net",
     "spec_files": [
-      "/Users/fishy/Library/Application Support/restish/specs/pushover-v1.json"
+      "<absolute-home>/Library/Application Support/restish/specs/pushover-v1.json"
     ]
   }
 }
 ```
+
+Replace `<absolute-home>` with your home directory (e.g., `/Users/you`).
 
 **4. Create the wrapper script:**
 
