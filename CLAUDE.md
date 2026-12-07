@@ -28,7 +28,7 @@ skill-name/
 
 ## Existing Skills
 
-cowsay, font-extractor, home-assistant, unifi-api, pushover, tailscale-policy-manager, imsg, youtube-data-api, mastodon-cli, obsidian-cli, self-improvement, skills-manager, homebrew-dev, planka, pre-flight, and others.
+cowsay, font-extractor, home-assistant, unifi-api, pushover, tailscale-policy-manager, imsg, youtube-data-api, mastodon-cli, obsidian-cli, self-improvement, skills-manager, homebrew-dev, planka, pre-flight, context-window, and others.
 
 ## Files to Know
 
