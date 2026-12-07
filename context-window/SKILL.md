@@ -56,6 +56,10 @@ everywhere. `--settings <path>` targets an exact file instead.
 
 ## 3. Write it
 
+Path note: the commands below use the standard Claude Code install location
+(`~/.claude/skills/context-window`). If the skill was installed elsewhere — for
+example by `skills.sh` or a plugin marketplace — substitute that directory.
+
 ```bash
 # explicit number
 python3 ~/.claude/skills/context-window/scripts/context_window.py set \
